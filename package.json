@@ -9,6 +9,7 @@
     "parse": "node scripts/parse-bank.mjs data/raw-text-runs.json data/questions.json",
     "build": "node scripts/build-bank-js.mjs",
     "sql": "node scripts/gen-supabase-sql.mjs",
+    "standalone": "node scripts/build-standalone.mjs",
     "start": "node scripts/serve.mjs 4173"
   }
 }
