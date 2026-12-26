@@ -1,0 +1,14 @@
+{
+  "name": "molecular-biology-quiz-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "分子生物学习题库（生物制药 2026.12）刷题 PWA：章节练习、随机测试、错题本、收藏、背诵卡片、学习统计",
+  "type": "module",
+  "scripts": {
+    "extract": "node scripts/extract-text.mjs \"D:\\下载\\分子生物学习题库-生物制药2026.12.pdf\" data/raw-text.txt",
+    "parse": "node scripts/parse-bank.mjs data/raw-text-runs.json data/questions.json",
+    "build": "node scripts/build-bank-js.mjs",
+    "sql": "node scripts/gen-supabase-sql.mjs",
+    "start": "node scripts/serve.mjs 4173"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "分子生物学刷题",
+  "short_name": "分子刷题",
+  "description": "分子生物学习题库（生物制药 2026.12）刷题应用：章节练习、随机测试、错题本、收藏、背诵卡片与学习统计",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f0e6",
+  "theme_color": "#0f5c5a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
